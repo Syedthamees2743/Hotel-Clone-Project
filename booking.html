@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay - Eeden Woods Boutique Hotel in Munnar</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <meta name="description" content="Book your stay at Eeden Woods boutique hotel in Munnar. Check availability, select rooms, and make secure online reservations.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <style>/* Booking Page CSS - Eeden Woods Boutique Hotel */
+
+/* CSS Variables - Consistent with Home page */
+:root {
+    --primary-green: #2d5f3f;
+    --light-green: #4a7c59;
+    --accent-green: #8fb996;
+    --pale-green: #cfe1b9;
+    --gold: #d4af37;
+    --light-gold: #f4e5c2;
+    --brown: #6b4423;
+    --light-brown: #a67c52;
+    --white: #ffffff;
+    --off-white: #f8f9fa;
+    --light-gray: #f1f3f4;
+    --medium-gray: #e0e0e0;
+    --dark-gray: #333333;
+    --text-dark: #2c3e50;
+    --text-light: #6c757d;
+    
+    --font-primary: 'Playfair Display', serif;
+    --font-secondary: 'Poppins', sans-serif;
+    
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.25);
+    
+    --transition: all 0.3s ease;
+    --transition-slow: all 0.5s ease;
+}
+
+/* Base Styles - Matching Home page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-secondary);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Typography - Consistent with Home page */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-primary);
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-size: 1.875rem;
+}
+
+h4 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-green);
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--light-green);
+}
+
+/* Header & Navigation - Same as Home page */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.nav-logo img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-family: var(--font-secondary);
+    font-weight: 500;
+    color: var(--text-dark);
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-green);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-green);
+}
+
+.nav-cta .btn {
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: var(--text-dark);
+    margin: 3px 0;
+    transition: var(--transition);
+}
+
+/* Hero Section - Consistent with Home page */
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(45, 95, 63, 0.7) 0%, rgba(143, 185, 150, 0.5) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    text-align: center;
+    color: var(--white);
+    padding: 2rem;
+    max-width: 800px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    color: var(--white);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Buttons - Same as Home page */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    font-family: var(--font-secondary);
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: center;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--light-gray);
+    transform: translateY(-2px);
+    color: var(--primary-green);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.btn-outline:hover {
+    background-color: var(--white);
+    color: var(--primary-green);
+}
+
+.btn-secondary {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--light-gold);
+    color: var(--text-dark);
+}
+
+.btn-sm {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.875rem;
+}
+
+/* Booking Form Section - Styled like Home page sections */
+.booking-form-section {
+    padding: 5rem 0;
+    background-color: var(--off-white);
+}
+
+.booking-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.booking-form-container {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+}
+
+.booking-form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+/* Form Styles - Consistent with Home page */
+.booking-form {
+    max-width: 100%;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.875rem;
+    border: 1px solid var(--medium-gray);
+    border-radius: 8px;
+    font-family: var(--font-secondary);
+    font-size: 1rem;
+    transition: var(--transition);
+    background-color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 3px rgba(45, 95, 63, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.promo-code-wrapper {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.promo-code-wrapper input {
+    flex: 1;
+}
+
+/* Booking Summary - Styled like Home page elements */
+.booking-summary-container {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+    position: sticky;
+    top: 100px;
+    transition: var(--transition);
+}
+
+.booking-summary-container:hover {
+    box-shadow: var(--shadow-xl);
+}
+
+.booking-summary-container h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+.booking-summary {
+    border: 1px solid var(--medium-gray);
+    border-radius: 10px;
+    padding: 1.5rem;
+    background-color: var(--off-white);
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.summary-label {
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.summary-value {
+    font-weight: 600;
+    color: var(--primary-green);
+}
+
+.summary-divider {
+    height: 1px;
+    background-color: var(--medium-gray);
+    margin: 1rem 0;
+}
+
+.summary-item.total {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary-green);
+    padding-top: 0.5rem;
+}
+
+.discount-item {
+    color: var(--accent-green);
+}
+
+/* Available Rooms Section - Styled like Home page featured rooms */
+.available-rooms-section {
+    padding: 5rem 0;
+    background-color: var(--white);
+    display: none;
+}
+
+.available-rooms-section.active {
+    display: block;
+}
+
+.available-rooms-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+.rooms-list {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.room-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    transition: var(--transition);
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+.room-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.room-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-slow);
+}
+
+.room-card:hover .room-image img {
+    transform: scale(1.05);
+}
+
+.room-price {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: 500;
+    box-shadow: var(--shadow-md);
+}
+
+.price-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.25rem;
+}
+
+.price-value {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.price-unit {
+    font-size: 0.875rem;
+}
+
+.room-content {
+    padding: 1.5rem;
+}
+
+.room-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: var(--primary-green);
+}
+
+.room-content p {
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+}
+
+.room-features {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: var(--pale-green);
+    border-radius: 6px;
+    font-size: 0.875rem;
+    color: var(--text-dark);
+}
+
+.feature-item i {
+    color: var(--primary-green);
+}
+
+/* Guest Information Section - Styled like Home page sections */
+.guest-info-section {
+    padding: 5rem 0;
+    background-color: var(--off-white);
+    display: none;
+}
+
+.guest-info-section.active {
+    display: block;
+}
+
+.guest-info-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+.guest-info-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+    margin-top: 0.25rem;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* Payment Section - Styled like Home page sections */
+.payment-section {
+    padding: 5rem 0;
+    background-color: var(--white);
+    display: none;
+}
+
+.payment-section.active {
+    display: block;
+}
+
+.payment-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+.payment-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+}
+
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.payment-method {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    border: 2px solid var(--medium-gray);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.payment-method:hover {
+    border-color: var(--primary-green);
+    background-color: var(--pale-green);
+}
+
+.payment-method.active {
+    border-color: var(--primary-green);
+    background-color: var(--pale-green);
+}
+
+.payment-method i {
+    font-size: 1.5rem;
+    color: var(--primary-green);
+}
+
+.payment-form-content {
+    display: none;
+}
+
+.payment-form-content.active {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.payment-summary {
+    background-color: var(--off-white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.secure-payment-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    color: var(--text-light);
+}
+
+.secure-payment-info i {
+    color: var(--accent-green);
+    font-size: 1.25rem;
+}
+
+/* Booking Confirmation Section - Styled like Home page sections */
+.booking-confirmation-section {
+    padding: 5rem 0;
+    background-color: var(--off-white);
+    display: none;
+}
+
+.booking-confirmation-section.active {
+    display: block;
+}
+
+.confirmation-content {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.confirmation-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--accent-green) 0%, var(--primary-green) 100%);
+    border-radius: 50%;
+    font-size: 3rem;
+    color: var(--white);
+    animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.confirmation-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-green);
+}
+
+.confirmation-content p {
+    margin-bottom: 2rem;
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+.booking-details {
+    background-color: var(--off-white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.booking-details h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--primary-green);
+    text-align: center;
+}
+
+.booking-info {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.info-value {
+    font-weight: 600;
+    color: var(--primary-green);
+}
+
+.confirmation-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Progress Indicator */
+.progress-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--medium-gray);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.step-number.active {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.step-number.completed {
+    background-color: var(--accent-green);
+    color: var(--white);
+}
+
+.step-label {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    text-align: center;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--light-gray);
+    border-top: 2px solid var(--primary-green);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading .loading-spinner {
+    display: block;
+}
+
+/* Error States */
+.form-group.error input,
+.form-group.error select,
+.form-group.error textarea {
+    border-color: #e74c3c;
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+.form-group.error .error-message {
+    display: block;
+}
+
+/* Success States */
+.form-group.success input,
+.form-group.success select,
+.form-group.success textarea {
+    border-color: var(--accent-green);
+}
+
+/* CTA Section - Same as Home page */
+.cta-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%);
+    color: var(--white);
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--white);
+}
+
+.cta-content p {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    color: var(--white);
+}
+
+.cta-section .btn-primary {
+    background-color: var(--white);
+    color: var(--primary-green);
+}
+
+.cta-section .btn-primary:hover {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+/* Footer - Same as Home page */
+.footer {
+    background-color: var(--text-dark);
+    color: var(--white);
+    padding: 4rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-logo img {
+    height: 50px;
+    margin-bottom: 1rem;
+}
+
+.footer-about p {
+    margin-bottom: 1.5rem;
+    color: var(--light-gray);
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-newsletter h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    color: var(--white);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: var(--light-gray);
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-item i {
+    color: var(--gold);
+    margin-top: 0.25rem;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid var(--medium-gray);
+    border-radius: 5px;
+    background-color: var(--white);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--medium-gray);
+    color: var(--light-gray);
+}
+
+.footer-bottom a {
+    color: var(--light-gray);
+}
+
+.footer-bottom a:hover {
+    color: var(--gold);
+}
+
+/* Animations - Same as Home page */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design - Same as Home page */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .booking-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .booking-summary-container {
+        position: static;
+        margin-top: 2rem;
+    }
+    
+    .payment-methods {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: var(--transition);
+        box-shadow: var(--shadow-lg);
+        padding: 2rem 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .confirmation-actions {
+        flex-direction: column;
+    }
+    
+    .confirmation-actions .btn {
+        width: 100%;
+    }
+    
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+    
+    .progress-indicator {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .booking-form-container,
+    .guest-info-form,
+    .payment-form {
+        padding: 1.5rem;
+    }
+    
+    .confirmation-content {
+        padding: 2rem 1.5rem;
+    }
+    
+    .confirmation-icon {
+        width: 80px;
+        height: 80px;
+        font-size: 2.5rem;
+    }
+    
+    .promo-code-wrapper {
+        flex-direction: column;
+    }
+    
+    .promo-code-wrapper .btn {
+        width: 100%;
+    }
+    
+    .room-content {
+        padding: 1rem;
+    }
+    
+    .room-features {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .feature-item {
+        justify-content: flex-start;
+    }
+}</style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-logo">
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="Eeden Woods Logo">
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms & Suites</a></li>
+                    <li class="nav-item"><a href="amenities.html" class="nav-link">Amenities</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero booking-hero">
+        <div class="hero-bg">
+            <video src="img/eden-video.mp4" autoplay muted loop></video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">Book Your Stay</h1>
+                <p class="hero-subtitle">Reserve your room at Eeden Woods and experience the beauty of Munnar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form-section">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-form-container">
+                    <h2>Check Availability</h2>
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Check-in Date</label>
+                                <input type="text" id="checkin" name="checkin" placeholder="Select date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Check-out Date</label>
+                                <input type="text" id="checkout" name="checkout" placeholder="Select date" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adults">Adults</label>
+                                <select id="adults" name="adults" required>
+                                    <option value="1">1 Adult</option>
+                                    <option value="2" selected>2 Adults</option>
+                                    <option value="3">3 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="children">Children (0-12 years)</label>
+                                <select id="children" name="children">
+                                    <option value="0" selected>No Children</option>
+                                    <option value="1">1 Child</option>
+                                    <option value="2">2 Children</option>
+                                    <option value="3">3 Children</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+                            <select id="room-type" name="room-type" required>
+                                <option value="" selected disabled>Select a room type</option>
+                                <option value="deluxe">Deluxe Room - ₹8,500/night</option>
+                                <option value="cottage">Mountain View Cottage - ₹12,500/night</option>
+                                <option value="suite">Premium Suite - ₹18,000/night</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="promo-code">Promo Code (Optional)</label>
+                            <div class="promo-code-wrapper">
+                                <input type="text" id="promo-code" name="promo-code" placeholder="Enter promo code">
+                                <button type="button" id="apply-promo" class="btn btn-outline">Apply</button>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Check Availability</button>
+                    </form>
+                </div>
+                
+                <div class="booking-summary-container">
+                    <h3>Booking Summary</h3>
+                    <div class="booking-summary">
+                        <div class="summary-item">
+                            <span class="summary-label">Check-in:</span>
+                            <span class="summary-value" id="summary-checkin">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Check-out:</span>
+                            <span class="summary-value" id="summary-checkout">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Nights:</span>
+                            <span class="summary-value" id="summary-nights">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Room Type:</span>
+                            <span class="summary-value" id="summary-room-type">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Guests:</span>
+                            <span class="summary-value" id="summary-guests">-</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-item">
+                            <span class="summary-label">Room Rate:</span>
+                            <span class="summary-value" id="summary-room-rate">₹0</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Taxes (18% GST):</span>
+                            <span class="summary-value" id="summary-taxes">₹0</span>
+                        </div>
+                        <div class="summary-item discount-item" style="display: none;">
+                            <span class="summary-label">Discount:</span>
+                            <span class="summary-value" id="summary-discount">-₹0</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-item total">
+                            <span class="summary-label">Total Amount:</span>
+                            <span class="summary-value" id="summary-total">₹0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Available Rooms Section -->
+    <section class="available-rooms-section" style="display: none;">
+        <div class="container">
+            <h2>Available Rooms</h2>
+            <div class="rooms-list" id="rooms-list">
+                <!-- Rooms will be dynamically loaded here based on availability -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Information Section -->
+    <section class="guest-info-section" style="display: none;">
+        <div class="container">
+            <h2>Guest Information</h2>
+            <div class="guest-info-form">
+                <form id="guest-info-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name *</label>
+                            <input type="text" id="first-name" name="first-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name *</label>
+                            <input type="text" id="last-name" name="last-name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="state">State *</label>
+                            <input type="text" id="state" name="state" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="postal-code">Postal Code *</label>
+                            <input type="text" id="postal-code" name="postal-code" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="country">Country *</label>
+                        <select id="country" name="country" required>
+                            <option value="India" selected>India</option>
+                            <option value="United States">United States</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="special-requests">Special Requests (Optional)</label>
+                        <textarea id="special-requests" name="special-requests" rows="4" placeholder="Any special requests or requirements for your stay"></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the <a href="policies.html" target="_blank">terms and conditions</a> and <a href="policies.html" target="_blank">cancellation policy</a></label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" style="display: none;">
+        <div class="container">
+            <h2>Payment Information</h2>
+            <div class="payment-form">
+                <form id="payment-form">
+                    <div class="payment-methods">
+                        <div class="payment-method active" data-method="card">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Credit/Debit Card</span>
+                        </div>
+                        <div class="payment-method" data-method="upi">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>UPI</span>
+                        </div>
+                        <div class="payment-method" data-method="netbanking">
+                            <i class="fas fa-university"></i>
+                            <span>Net Banking</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Credit/Debit Card Form -->
+                    <div class="payment-form-content active" id="card-form">
+                        <div class="form-group">
+                            <label for="card-number">Card Number *</label>
+                            <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="card-name">Name on Card *</label>
+                                <input type="text" id="card-name" name="card-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-expiry">Expiry Date *</label>
+                                <input type="text" id="card-expiry" name="card-expiry" placeholder="MM/YY" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-cvv">CVV *</label>
+                                <input type="text" id="card-cvv" name="card-cvv" placeholder="123" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- UPI Form -->
+                    <div class="payment-form-content" id="upi-form">
+                        <div class="form-group">
+                            <label for="upi-id">UPI ID *</label>
+                            <input type="text" id="upi-id" name="upi-id" placeholder="yourname@upi" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Net Banking Form -->
+                    <div class="payment-form-content" id="netbanking-form">
+                        <div class="form-group">
+                            <label for="bank-select">Select Bank *</label>
+                            <select id="bank-select" name="bank-select" required>
+                                <option value="" selected disabled>Select your bank</option>
+                                <option value="sbi">State Bank of India</option>
+                                <option value="hdfc">HDFC Bank</option>
+                                <option value="icici">ICICI Bank</option>
+                                <option value="axis">Axis Bank</option>
+                                <option value="kotak">Kotak Mahindra Bank</option>
+                                <option value="pnb">Punjab National Bank</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-summary">
+                        <div class="summary-item">
+                            <span class="summary-label">Total Amount:</span>
+                            <span class="summary-value" id="payment-total">₹0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="secure-payment-info">
+                        <i class="fas fa-lock"></i>
+                        <span>Your payment information is secure and encrypted</span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Complete Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Confirmation Section -->
+    <section class="booking-confirmation-section" style="display: none;">
+        <div class="container">
+            <div class="confirmation-content">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Booking Confirmed!</h2>
+                <p>Thank you for choosing Eeden Woods. Your reservation has been confirmed and a confirmation email has been sent to your registered email address.</p>
+                
+                <div class="booking-details">
+                    <h3>Booking Details</h3>
+                    <div class="booking-info">
+                        <div class="info-row">
+                            <span class="info-label">Confirmation Number:</span>
+                            <span class="info-value" id="confirmation-number">EW123456</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Guest Name:</span>
+                            <span class="info-value" id="guest-name">-</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Check-in Date:</span>
+                            <span class="info-value" id="confirm-checkin">-</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Check-out Date:</span>
+                            <span class="info-value" id="confirm-checkout">-</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Room Type:</span>
+                            <span class="info-value" id="confirm-room-type">-</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Total Amount Paid:</span>
+                            <span class="info-value" id="confirm-total">-</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="confirmation-actions">
+                    <a href="index.html" class="btn btn-primary">Back to Home</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="img/logo.png" alt="Eeden Woods Logo">
+                    </div>
+                    <p>Eeden Woods is a boutique hotel nestled in the misty hills of Munnar, offering luxury accommodations with breathtaking views of the Western Ghats.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Eeden Woods, NH-49, Munnar<br>IDUKKI, Kerala - 685612</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>reservations@edenwoods.com</p>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers and updates from Eeden Woods</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Eeden Woods. All Rights Reserved. | <a href="policies.html">Privacy Policy</a> | <a href="policies.html">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+</body>
+</html>

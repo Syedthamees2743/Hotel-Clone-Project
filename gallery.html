@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Eeden Woods Boutique Hotel in Munnar</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <meta name="description" content="Explore the gallery of Eeden Woods boutique hotel in Munnar. View images of our luxury rooms, property, nature, food, and activities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-logo">
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="Eeden Woods Logo">
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms & Suites</a></li>
+                    <li class="nav-item"><a href="amenities.html" class="nav-link">Amenities</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li class="nav-item"><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero gallery-hero">
+        <div class="hero-bg">
+            <img src="img/view image.jpg" alt="Gallery Hero">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">Gallery</h1>
+                <p class="hero-subtitle">A visual journey through the Eeden Woods experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter Section -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="property">Property</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="activities">Activities</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="gallery-grid-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Rooms Gallery Items -->
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/deluxe room.jpg" alt="Deluxe Room">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Deluxe Room</h4>
+                            <p>Comfortable and elegantly designed</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/deluxe-room-1.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/retreat-bathroom.jpg" alt="Deluxe Room Bathroom">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Deluxe Room Bathroom</h4>
+                            <p>Modern amenities with elegant fixtures</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/deluxe-room-bathroom.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/mountain view.jpg" alt="Mountain View Cottage Bedroom">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Mountain View Cottage</h4>
+                            <p>Spacious bedroom with mountain views</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/cottage-bedroom.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/serinity-spring-balcony.jpg" alt="Cottage Balcony">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Cottage Balcony</h4>
+                            <p>Private balcony with seating area</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/cottage-balcony.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/premium suite.jpg" alt="Premium Suite Living Area">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Premium Suite Living Area</h4>
+                            <p>Spacious living area with valley views</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/suite-living.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="img/premium suite bathroom.jpg" alt="Premium Suite Bathroom">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Premium Suite Bathroom</h4>
+                            <p>Luxurious bathroom with bathtub</p>
+                            <button class="view-btn" data-image="images/gallery/rooms/suite-bathroom.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Gallery Items -->
+                <div class="gallery-item" data-category="property">
+                    <img src="img/retreat-villa-exterior.jpg" alt="Hotel Exterior">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Exterior</h4>
+                            <p>Beautiful architecture blending with nature</p>
+                            <button class="view-btn" data-image="images/gallery/property/hotel-exterior.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="property">
+                    <img src="img/Amenities.jpg" alt="Hotel Reception">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Reception</h4>
+                            <p>Warm welcome at our elegant reception</p>
+                            <button class="view-btn" data-image="images/gallery/property/reception.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="property">
+                    <img src="img/hotel lobby.jpg" alt="Hotel Lobby">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Lobby</h4>
+                            <p>Cozy seating area with mountain views</p>
+                            <button class="view-btn" data-image="images/gallery/property/lobby.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="property">
+                    <img src="img/tea garden.jpg" alt="Hotel Garden">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Garden</h4>
+                            <p>Lush greenery surrounding the property</p>
+                            <button class="view-btn" data-image="images/gallery/property/garden.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="property">
+                    <img src="img/hotel terrace.jpg" alt="Hotel Terrace">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Terrace</h4>
+                            <p>Perfect spot for stargazing</p>
+                            <button class="view-btn" data-image="images/gallery/property/terrace.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="property">
+                    <img src="img/hotel parking.jpg" alt="Hotel Parking">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Hotel Parking</h4>
+                            <p>Secure parking for our guests</p>
+                            <button class="view-btn" data-image="images/gallery/property/parking.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Nature Gallery Items -->
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/misty mountain.jpg" alt="Misty Mountains">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Misty Mountains</h4>
+                            <p>Breathtaking views of the Western Ghats</p>
+                            <button class="view-btn" data-image="img/misty mountain.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/restratunt view.jpg" alt="Tea Plantation">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Tea Plantation</h4>
+                            <p>Lush green tea gardens surrounding the hotel</p>
+                            <button class="view-btn" data-image="images/gallery/nature/tea-plantation.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/sunrise.jpg" alt="Sunrise">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Sunrise</h4>
+                            <p>Spectacular sunrise over the mountains</p>
+                            <button class="view-btn" data-image="img/sunrise.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/Bison-valley.jpg" alt="Valley View">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Valley View</h4>
+                            <p>Panoramic views of the valley</p>
+                            <button class="view-btn" data-image="img/Bison-valley.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/waterfall" alt="Waterfall">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Waterfall</h4>
+                            <p>Nearby waterfall during monsoon</p>
+                            <button class="view-btn" data-image="img/waterfall.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="img/birds.jpg" alt="Birds">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Exotic Birds</h4>
+                            <p>Colorful birds found in the region</p>
+                            <button class="view-btn" data-image="img/birds.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Food Gallery Items -->
+                <div class="gallery-item" data-category="food">
+                    <img src="img/kerala sadhaya.jpg" alt="Kerala Sadya">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Kerala Sadya</h4>
+                            <p>Traditional feast served on banana leaf</p>
+                            <button class="view-btn" data-image="img/kerala sadhaya.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="img/breakfast.jpg" alt="Breakfast">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Continental Breakfast</h4>
+                            <p>Delicious breakfast with mountain views</p>
+                            <button class="view-btn" data-image="img/breakfast.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="img/dinner.jpg" alt="Dinner">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Candlelight Dinner</h4>
+                            <p>Romantic dinner under the stars</p>
+                            <button class="view-btn" data-image="img/dinner.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="img/tea-plucking.jpg" alt="Tea Tasting">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Tea Tasting</h4>
+                            <p>Sample different varieties of Munnar tea</p>
+                            <button class="view-btn" data-image="img/tea-plucking.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="img/dessert.jpg" alt="Dessert">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Dessert</h4>
+                            <p>Delectable sweet treats</p>
+                            <button class="view-btn" data-image="img/dessert.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="img/barbeque.jpg" alt="Barbecue">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Barbecue Night</h4>
+                            <p>Grilled delicacies by the poolside</p>
+                            <button class="view-btn" data-image="img/barbeque.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Activities Gallery Items -->
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/nature-walk.jpg" alt="Nature Walk">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Nature Walk</h4>
+                            <p>Guided walk through the surrounding forests</p>
+                            <button class="view-btn" data-image="img/nature-walk.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/tea-plantation.jpg" alt="Tea Plantation Tour">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Tea Plantation Tour</h4>
+                            <p>Learn about tea cultivation</p>
+                            <button class="view-btn" data-image="img/tea-plantation.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/mountain view.jpg" alt="Bird Watching">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Bird Watching</h4>
+                            <p>Spot endemic birds of the Western Ghats</p>
+                            <button class="view-btn" data-image="img/mountain view.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/meditation.jpg" alt="Yoga">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Yoga Session</h4>
+                            <p>Morning yoga with mountain views</p>
+                            <button class="view-btn" data-image="img/meditation.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/ayurveda-spa.jpg" alt="Spa Treatment">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Spa Treatment</h4>
+                            <p>Rejuvenating Ayurvedic massage</p>
+                            <button class="view-btn" data-image="img/ayurveda-spa.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="img/sightseeing.jpg" alt="Sightseeing">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Sightseeing</h4>
+                            <p>Explore nearby attractions</p>
+                            <button class="view-btn" data-image="img/sightseeing.jpg"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal">
+        <div class="lightbox-content">
+            <button class="lightbox-close"><i class="fas fa-times"></i></button>
+            <img src="" alt="Gallery Image" class="lightbox-image">
+            <div class="lightbox-caption">
+                <h3>edenwoods</h3>
+                <p></p>
+            </div>
+            <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Eeden Woods?</h2>
+                <p>Book your stay and create your own memories in the hills of Munnar</p>
+                <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="img/logo.png" alt="Eeden Woods Logo">
+                    </div>
+                    <p>Eeden Woods is a boutique hotel nestled in the misty hills of Munnar, offering luxury accommodations with breathtaking views of the Western Ghats.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Eeden Woods, NH-49, Munnar<br>IDUKKI, Kerala - 685612</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>reservations@edenwoods.com</p>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers and updates from Eeden Woods</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Eeden Woods. All Rights Reserved. | <a href="policies.html">Privacy Policy</a> | <a href="policies.html">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
